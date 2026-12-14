@@ -29,6 +29,7 @@ The skill acts as a senior engineering partner for:
 - Default stack with explicit justification requirements.
 - Security and accessibility treated as baseline requirements.
 - Templates for project briefs and implementation plans.
+- Reusable prompt templates: master engineering instructions and a resource-constrained MVP spec.
 - Evaluation scenarios for manual skill validation.
 
 ## Repository structure
@@ -40,7 +41,8 @@ personal-engineering-playbook/
 ├── templates/
 │   ├── project-brief.md
 │   ├── implementation-plan.md
-│   └── spec.md
+│   ├── spec.md
+│   └── master-instructions.md
 ├── evaluations/
 ├── README.md
 ├── LICENSE
