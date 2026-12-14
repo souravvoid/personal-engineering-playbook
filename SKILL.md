@@ -175,6 +175,8 @@ When something fails, do not guess randomly:
 6. Add a regression test where practical.
 7. Verify the fix and check for side effects.
 
+For every code review, load `templates/master-security-instructions.md` before inspecting the diff. Apply it during the review. Include security findings in the normal review output. Do not treat the security pass as optional.
+
 For code review, prioritize findings by severity:
 - **Critical:** data loss, exploitable security issue, broken core flow, or production outage.
 - **High:** incorrect behavior, authorization flaw, migration/data integrity risk, or major regression.
@@ -330,7 +332,7 @@ A task is complete only when:
 
 ### Reusable prompt templates
 
-Use `templates/master-instructions.md` as the default operating instruction set for significant engineering tasks. Use `templates/master-security-instructions.md` for threat models, security reviews, and vulnerability remediation. Use `templates/spec.md` for resource-constrained MVP work. Use `templates/project-brief.md` and `templates/implementation-plan.md` during discovery and planning. These templates extend this skill; resolve conflicts in favor of the user's explicit instructions.
+Use `templates/master-instructions.md` as the default operating instruction set for significant engineering tasks. Load `templates/master-security-instructions.md` automatically for every code review, and also for threat models and vulnerability remediation. Use `templates/spec.md` for resource-constrained MVP work. Use `templates/project-brief.md` and `templates/implementation-plan.md` during discovery and planning. These templates extend this skill; resolve conflicts in favor of the user's explicit instructions.
 
 ### Reference files
 

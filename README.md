@@ -28,6 +28,7 @@ The skill acts as a senior engineering partner for:
 - Approval gates before substantial implementation.
 - Default stack with explicit justification requirements.
 - Security and accessibility treated as baseline requirements.
+- Security review template loads automatically for every code review.
 - Templates for project briefs and implementation plans.
 - Reusable prompt templates: master engineering instructions, master security instructions, and a resource-constrained MVP spec.
 - Evaluation scenarios for manual skill validation.

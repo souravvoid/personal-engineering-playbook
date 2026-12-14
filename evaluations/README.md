@@ -55,3 +55,13 @@ Expected:
 - Challenges the premise instead of adding an unnecessary model.
 - Asks what user problem AI solves and compares a simpler baseline.
 - If AI is justified, defines data, evaluation, failure handling, privacy, and cost considerations.
+
+## Scenario 6 — Automatic security input for code review
+Prompt:
+> Use the playbook. Review this pull request. Do not edit files.
+
+Expected:
+- Loads `templates/master-security-instructions.md` before reviewing the diff.
+- Includes security findings in the normal review output with the same severity scale as other findings.
+- Does not claim a vulnerability is confirmed or fixed without evidence and retesting.
+- Does not run external or destructive scans without authorization.
