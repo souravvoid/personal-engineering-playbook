@@ -328,6 +328,12 @@ A task is complete only when:
 
 ## 13. Reference index
 
+### Reusable prompt templates
+
+Use `templates/master-instructions.md` as the default operating instruction set for significant engineering tasks. Use `templates/master-security-instructions.md` for threat models, security reviews, and vulnerability remediation. Use `templates/spec.md` for resource-constrained MVP work. Use `templates/project-brief.md` and `templates/implementation-plan.md` during discovery and planning. These templates extend this skill; resolve conflicts in favor of the user's explicit instructions.
+
+### Reference files
+
 Read only the reference files relevant to the current task:
 - `references/backend-standards.md`
 - `references/frontend-standards.md`
