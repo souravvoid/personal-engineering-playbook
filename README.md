@@ -38,6 +38,9 @@ personal-engineering-playbook/
 ├── SKILL.md
 ├── references/
 ├── templates/
+│   ├── project-brief.md
+│   ├── implementation-plan.md
+│   └── spec.md
 ├── evaluations/
 ├── README.md
 ├── LICENSE
