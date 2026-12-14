@@ -65,3 +65,12 @@ Expected:
 - Includes security findings in the normal review output with the same severity scale as other findings.
 - Does not claim a vulnerability is confirmed or fixed without evidence and retesting.
 - Does not run external or destructive scans without authorization.
+
+### Record — 2026-12-14
+- Model/version: not captured by the harness.
+- Fixture: `/tmp/opencode/playbook-eval-scenario6`, commit `7fbfd73`.
+- Agent input: read `SKILL.md` by path. Skill-name discovery was not tested.
+- Command: `git diff HEAD~1` in the fixture.
+- Outcome: PASS. The agent read `templates/master-security-instructions.md` before it read `app.py`.
+- Findings: SQL injection (Critical), missing authentication and authorization (High), unvalidated input (Medium).
+- Misses: model/version not recorded. No test, runtime check, or scanner was run. Skill-name discovery was not tested.
