@@ -1,7 +1,8 @@
 # Personal Engineering Playbook (OpenCode Skill)
 
-Reusable OpenCode skill for hackathons and personal software projects. Version 2
-incorporates documented workflow patterns and evaluation scenarios.
+Reusable OpenCode skill for hackathons and personal software projects.
+Current release: 0.1.0-beta.1. It incorporates documented workflow patterns,
+reusable prompt templates, and evaluation scenarios.
 
 This repository is an **OpenCode skill**, not a standalone application. It contains
 instructions, references, templates, and evaluation scenarios that OpenCode loads

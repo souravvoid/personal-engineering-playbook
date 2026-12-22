@@ -16,7 +16,7 @@ All notable changes to this project are documented in this file.
 - `SKILL.md` now loads `templates/master-security-instructions.md` automatically for every code review.
 - `README.md` lists the new templates and the automatic security review behavior.
 
-## [2.0.0] - 2026-11-15
+## [0.0.1] - 2026-11-15
 
 ### Added
 - Initial public release of the Personal Engineering Playbook OpenCode skill.
