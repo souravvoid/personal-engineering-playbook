@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented in this file.
 
-## [2.1.0-beta.1] - 2026-12-22
+## [0.1.0-beta.1] - 2026-12-22
 
 ### Added
 - Reusable prompt template `templates/spec.md` for resource-constrained MVP work.
