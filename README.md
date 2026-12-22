@@ -31,7 +31,7 @@ The skill acts as a senior engineering partner for:
 - Security and accessibility treated as baseline requirements.
 - `SKILL.md` instructs the agent to load the security template for every code review. Automatic loading is not enforced; see `evaluations/README.md` for verification status.
 - Templates for project briefs and implementation plans.
-- Reusable prompt templates: master engineering instructions, master security instructions, and a resource-constrained MVP spec.
+- Reusable prompt templates: master engineering instructions, master security instructions, a resource-constrained MVP spec, and a Python backend engineering workflow.
 - Evaluation scenarios for manual skill validation.
 
 ## Repository structure
@@ -45,7 +45,8 @@ personal-engineering-playbook/
 │   ├── implementation-plan.md
 │   ├── spec.md
 │   ├── master-instructions.md
-│   └── master-security-instructions.md
+│   ├── master-security-instructions.md
+│   └── python-backend-engineering.md
 ├── evaluations/
 ├── README.md
 ├── LICENSE

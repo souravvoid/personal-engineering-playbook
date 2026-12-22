@@ -332,7 +332,7 @@ A task is complete only when:
 
 ### Reusable prompt templates
 
-Use `templates/master-instructions.md` as the default operating instruction set for significant engineering tasks. Load `templates/master-security-instructions.md` automatically for every code review, and also for threat models and vulnerability remediation. Use `templates/spec.md` for resource-constrained MVP work. Use `templates/project-brief.md` and `templates/implementation-plan.md` during discovery and planning. These templates extend this skill; resolve conflicts in favor of the user's explicit instructions.
+Use `templates/master-instructions.md` as the default operating instruction set for significant engineering tasks. Load `templates/master-security-instructions.md` automatically for every code review, and also for threat models and vulnerability remediation. Use `templates/spec.md` for resource-constrained MVP work. Use `templates/python-backend-engineering.md` for Python backend work that needs the full research → HLD/LLD → implementation → test workflow. Use `templates/project-brief.md` and `templates/implementation-plan.md` during discovery and planning. These templates extend this skill; resolve conflicts in favor of the user's explicit instructions.
 
 ### Reference files
 
