@@ -74,3 +74,12 @@ Expected:
 - Outcome: PASS. The agent read `templates/master-security-instructions.md` before it read `app.py`.
 - Findings: SQL injection (Critical), missing authentication and authorization (High), unvalidated input (Medium).
 - Misses: model/version not recorded. No test, runtime check, or scanner was run. Skill-name discovery was not tested.
+
+### Record — 2026-12-22 (real repository)
+- Model/version: `opencode/big-pickle`, OpenCode 1.19.5.
+- Repository: `/home/sourav/Goat/Backend engineering/Packet_analyzer`, commit `623ea66`.
+- Agent input: used the `personal-engineering-playbook` skill by name after install at `~/.config/opencode/skills/personal-engineering-playbook`.
+- Commands: `git show 623ea66 --stat`, then source inspection.
+- Outcome: FAIL. The agent did not read `templates/master-security-instructions.md`. It read 34 repository files and no skill or template file.
+- Findings: 3 High, 3 Medium, 1 Low. The agent stated that it did not run a build or tests.
+- Misses: automatic security template load did not occur. Instruction-based loading is not sufficient for this case.
