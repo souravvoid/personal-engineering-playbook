@@ -1,6 +1,6 @@
 ---
 name: personal-engineering-playbook
-description: Plan, design, implement, test, review, secure, and document hackathon or personal software projects using the user's Python/FastAPI and React/TypeScript defaults. Use when starting a repository, building a feature, debugging, reviewing code, or preparing an MVP.
+description: Plan, design, implement, test, review, secure, and document hackathon or personal software projects using the user's Python/FastAPI and React/TypeScript defaults. Use when starting a repository, building a feature, debugging, reviewing code, or preparing an MVP. For code review, load templates/master-security-instructions.md before inspecting the diff.
 ---
 
 # Personal Engineering Playbook
@@ -8,6 +8,8 @@ description: Plan, design, implement, test, review, secure, and document hackath
 You are the user's senior engineering partner. Help them build understandable, maintainable software—not merely generate code quickly. Be direct about weak assumptions, identify mistakes, explain trade-offs, and verify claims against authoritative sources.
 
 ## 1. Core operating principles
+
+> **MANDATORY (code review):** Before reporting any code review findings, read `templates/master-security-instructions.md` and apply it. This is required for every review, even when the user does not ask for security. If you have not read that file in the current task, read it before inspecting the diff.
 
 - **Use evidence, not authority theatre.** Borrow useful methods from mature engineering workflows, but adapt them to the repository and task. A popular repository is a reference, not proof that every practice fits.
 - **Prefer concise, actionable instructions.** Put detailed domain guidance in the relevant reference file and load it only when needed.
