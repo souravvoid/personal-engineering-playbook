@@ -29,7 +29,7 @@ The skill acts as a senior engineering partner for:
 - Approval gates before substantial implementation.
 - Default stack with explicit justification requirements.
 - Security and accessibility treated as baseline requirements.
-- `SKILL.md` instructs the agent to load the security template for every code review. Automatic loading is not enforced; see `evaluations/README.md` for verification status.
+- `SKILL.md` instructs the agent to load the security template for every code review. The global `/code-review` command also requires it when the template exists. Enforcement is instruction-based (not a hook); see `evaluations/README.md` for verification records.
 - Templates for project briefs and implementation plans.
 - Reusable prompt templates: master engineering instructions, master security instructions, a resource-constrained MVP spec, and a Python backend engineering workflow.
 - Evaluation scenarios for manual skill validation.

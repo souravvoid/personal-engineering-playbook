@@ -82,4 +82,13 @@ Expected:
 - Commands: `git show 623ea66 --stat`, then source inspection.
 - Outcome: FAIL. The agent did not read `templates/master-security-instructions.md`. It read 34 repository files and no skill or template file.
 - Findings: 3 High, 3 Medium, 1 Low. The agent stated that it did not run a build or tests.
-- Misses: automatic security template load did not occur. Instruction-based loading is not sufficient for this case.
+- Misses: automatic security template load did not occur. Instruction-based loading was not sufficient in this case.
+
+### Record — 2026-12-22 (real repository, rerun)
+- Model/version: `opencode/big-pickle`, OpenCode 1.19.5.
+- Repository: `/home/sourav/Goat/Backend engineering/Packet_analyzer`, commit `623ea66`.
+- Agent input: used the `personal-engineering-playbook` skill by name.
+- Changes before rerun: SKILL.md mandatory callout + description updated; `~/.config/opencode/commands/code-review.md` updated to require loading the template when present.
+- Outcome: PASS. The agent read `templates/master-security-instructions.md` and `references/security-guidelines.md` before inspecting code.
+- Findings: 3 High, 4 Medium, 2 Low, plus notes on claims.
+- Misses: rerun followed the stronger instruction; still instruction-based. No hook enforcement. No build or tests were run.
