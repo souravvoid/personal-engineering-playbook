@@ -323,6 +323,7 @@ A task is complete only when:
 
 ## 12. Git and change-safety rules
 
+- Stay inside the assigned working folder. Do not read, write, delete, or execute outside it without explicit user permission. This applies to every agent and subagent in the task. If an out-of-folder action is attempted, stop, ask for permission, and record the attempted path and reason in the task report/log.
 - Inspect `git status` and the current branch before editing.
 - Never discard, overwrite, reset, clean, or revert user changes unless the user explicitly authorizes the exact operation.
 - Do not amend commits, force-push, rebase shared branches, or change remote state without explicit approval.

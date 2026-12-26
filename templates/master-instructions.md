@@ -184,6 +184,13 @@ Explain:
 
 Treat Git as an important safety mechanism.
 
+### Workspace boundary
+
+- Stay inside the assigned working folder for the task.
+- Do not read, write, delete, or execute outside that folder without explicit user permission.
+- This rule applies to every agent and subagent involved in the task (for example X, Y, and Z working under the same task).
+- If an action would go outside the assigned folder, stop, ask for permission, and record the attempted path and reason in the task report/log.
+
 Before changing files:
 - Check Git status.
 - Identify the current branch.
